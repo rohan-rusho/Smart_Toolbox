@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Smart Toolbox</string>
+    <string name="title_home">Home</string>
+    <string name="title_tools">Tools</string>
+    <string name="title_history">History</string>
+    <string name="title_settings">Settings</string>
+    <string name="welcome_message">Welcome to Smart Toolbox</string>
+
+    <string-array name="conversion_types">
+        <item>Length</item>
+        <item>Weight</item>
+        <item>Temperature</item>
+        <item>Speed</item>
+        <item>Area</item>
+    </string-array>
+</resources>

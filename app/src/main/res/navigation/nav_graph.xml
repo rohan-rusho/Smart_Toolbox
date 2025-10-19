@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <!-- Main Navigation -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.toolboxpro.ultrasmart.fragments.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_tools"
+        android:name="com.toolboxpro.ultrasmart.fragments.ToolsListFragment"
+        android:label="Tools"
+        tools:layout="@layout/fragment_tools_list" />
+
+    <fragment
+        android:id="@+id/navigation_history"
+        android:name="com.toolboxpro.ultrasmart.fragments.HistoryFragment"
+        android:label="History"
+        tools:layout="@layout/fragment_history" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.toolboxpro.ultrasmart.fragments.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <!-- Global Actions to Tools -->
+    <action android:id="@+id/action_global_to_unitConverterFragment" app:destination="@id/unitConverterFragment"/>
+    <action android:id="@+id/action_global_to_qrCodeGeneratorFragment" app:destination="@id/qrCodeGeneratorFragment"/>
+    <action android:id="@+id/action_global_to_textCaseConverterFragment" app:destination="@id/textCaseConverterFragment"/>
+    <action android:id="@+id/action_global_to_bmiCalculatorFragment" app:destination="@id/bmiCalculatorFragment"/>
+    <action android:id="@+id/action_global_to_ageCalculatorFragment" app:destination="@id/ageCalculatorFragment"/>
+    <action android:id="@+id/action_global_to_passwordGeneratorFragment" app:destination="@id/passwordGeneratorFragment"/>
+    <action android:id="@+id/action_global_to_nicknameGeneratorFragment" app:destination="@id/nicknameGeneratorFragment"/>
+    <action android:id="@+id/action_global_to_randomNumberGeneratorFragment" app:destination="@id/randomNumberGeneratorFragment"/>
+    <action android:id="@+id/action_global_to_stopwatchFragment" app:destination="@id/stopwatchFragment"/>
+    <action android:id="@+id/action_global_to_notesFragment" app:destination="@id/notesFragment"/>
+    <action android:id="@+id/action_global_to_morseCodeConverterFragment" app:destination="@id/morseCodeConverterFragment"/>
+    <action android:id="@+id/action_global_to_diceRollerFragment" app:destination="@id/diceRollerFragment"/>
+
+    <!-- Tool Destinations -->
+    <fragment android:id="@+id/unitConverterFragment" android:name="com.toolboxpro.ultrasmart.fragments.UnitConverterFragment" android:label="Unit Converter" tools:layout="@layout/fragment_unit_converter" />
+    <fragment android:id="@+id/qrCodeGeneratorFragment" android:name="com.toolboxpro.ultrasmart.fragments.QrCodeGeneratorFragment" android:label="QR Code Generator" tools:layout="@layout/fragment_qr_code_generator" />
+    <fragment android:id="@+id/textCaseConverterFragment" android:name="com.toolboxpro.ultrasmart.fragments.TextCaseConverterFragment" android:label="Text Case Converter" tools:layout="@layout/fragment_text_case_converter" />
+    <fragment android:id="@+id/bmiCalculatorFragment" android:name="com.toolboxpro.ultrasmart.fragments.BmiCalculatorFragment" android:label="BMI Calculator" tools:layout="@layout/fragment_bmi_calculator" />
+    <fragment android:id="@+id/ageCalculatorFragment" android:name="com.toolboxpro.ultrasmart.fragments.AgeCalculatorFragment" android:label="Age Calculator" tools:layout="@layout/fragment_age_calculator" />
+    <fragment android:id="@+id/passwordGeneratorFragment" android:name="com.toolboxpro.ultrasmart.fragments.PasswordGeneratorFragment" android:label="Password Generator" tools:layout="@layout/fragment_password_generator" />
+    <fragment android:id="@+id/nicknameGeneratorFragment" android:name="com.toolboxpro.ultrasmart.fragments.NicknameGeneratorFragment" android:label="Nickname Generator" tools:layout="@layout/fragment_nickname_generator" />
+    <fragment android:id="@+id/randomNumberGeneratorFragment" android:name="com.toolboxpro.ultrasmart.fragments.RandomNumberGeneratorFragment" android:label="Random Number Generator" tools:layout="@layout/fragment_random_number_generator" />
+    <fragment android:id="@+id/stopwatchFragment" android:name="com.toolboxpro.ultrasmart.fragments.StopwatchFragment" android:label="Stopwatch" tools:layout="@layout/fragment_stopwatch" />
+    <fragment android:id="@+id/notesFragment" android:name="com.toolboxpro.ultrasmart.fragments.NotesFragment" android:label="Notes" tools:layout="@layout/fragment_notes" />
+    <fragment android:id="@+id/morseCodeConverterFragment" android:name="com.toolboxpro.ultrasmart.fragments.MorseCodeConverterFragment" android:label="Morse Code Converter" tools:layout="@layout/fragment_morse_code_converter" />
+    <fragment android:id="@+id/diceRollerFragment" android:name="com.toolboxpro.ultrasmart.fragments.DiceRollerFragment" android:label="Dice Roller" tools:layout="@layout/fragment_dice_roller" />
+
+</navigation>
